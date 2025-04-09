@@ -6,3 +6,4 @@ Title = Uproar Quiz
 * Boolean (True or False)
 * .format()
 
+# Title
